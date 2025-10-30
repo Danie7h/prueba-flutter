@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    lines_longer_than_80_chars: false
+
+analyzer:
+  exclude:
+    - lib/generated_plugin_registrant.dart
+    - test/_data/**
+    - analysis_options.yaml
+    - pubspec.yaml
+    - lib/**.g.dart
+    - test/**.mocks.dart
