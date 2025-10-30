@@ -23,7 +23,7 @@ A Flutter application for user registration with address management. This app al
 
 1. Clone the repository:
    ```sh
-   git clone <repository-url>
+   git clone https://github.com/Danie7h/prueba-flutter.git
    cd register_user
    ```
 
