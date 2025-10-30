@@ -141,12 +141,8 @@ flutter test
 
 ## Future Improvements
 
-- **Implement Web Storage**: Implement `localStorage` or `IndexedDB` for the web platform in `UserRepository`.
-- **Add Comprehensive Testing**: Add unit and widget tests for `UserListPage` and `UserListController`.
 - **Improve Error Handling**: Implement better error handling and user feedback mechanisms.
 - **Implement Pagination**: Add pagination or infinite scrolling for the user list.
-- **Create User Detail Page**: Implement the user detail page.
-- **Refactor `SignupUserPage`**: Break down the `SignupUserPage` into smaller widgets.
 - **Centralize Constants**: Centralize string and numerical constants.
 
 ## Contributing
